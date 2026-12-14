@@ -99,17 +99,9 @@ Me chamo Luiz Antônio, tenho 21 anos e sou natural de Minas Gerais. Concluí um
 
 ## 📌 Projetos em Destaque
 
-API chamada Imobiliária, com foco em boas práticas, organização de código e fundamentos sólidos de desenvolvimento backend.
-O sistema permite o gerenciamento de Imóveis, Agendamentos e Contratos, implementando operações completas de CRUD, além de contar com recursos essenciais para APIs modernas, como:
 
- ✔️ Autenticação de usuários
- ✔️ Paginação de resultados
- ✔️ Filtros com Django Filters
- ✔️ Banco de dados SQLite (configuração padrão)
- ✔️ Estrutura modular de apps seguindo boas práticas do Django
-
- - 🚀 Tecnologias: Python, Django
- - 🔗 Repositório: https://github.com/Luizlobo-spec/Imobiliaria
+ - 🚀 Tecnologias: C#, .NET, ASP.NET Core 
+ - 🔗 Repositório: https://github.com/Luizlobo-spec/API_Catalogo
 
 (Os demais projetos estão em desenvolvimento e podem ser acompanhados diretamente nos repositórios deste perfil.)
 
